@@ -1,0 +1,17 @@
+# Verified core Python libraries (Python 3.13.5; see Thesis Appendix B)
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.3
+pyarrow==19.0.0
+scikit-learn==1.8.0
+imbalanced-learn==0.14.2
+ml-research==0.5.3
+xgboost==3.4.1
+catboost==1.2.10
+# Verified with torch==2.9.0+cu128 (install matching CUDA wheel from pytorch.org if using GPU)
+torch>=2.9.0
+tabm==0.0.3
+matplotlib==3.10.9
+seaborn>=0.13.0
+cloudpickle
+jupyter
